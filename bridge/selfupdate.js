@@ -21,7 +21,7 @@ const SIG_ASSET = 'SHA256SUMS.sig';
 // signs each release's SHA256SUMS, as base64 SPKI DER. node dev/release-key.js
 // generate prints the value to paste here.
 const RELEASE_PUBLIC_KEY_UNSET = 'UNSET';
-const RELEASE_PUBLIC_KEY = RELEASE_PUBLIC_KEY_UNSET;
+const RELEASE_PUBLIC_KEY = 'MCowBQYDK2VwAyEAOKMdzAhSz9xbFQTBBGA5qCIK7OIxRD4CH1RK01yvAFg=';
 const ED25519_SIGNATURE_BYTES = 64;
 const MINUTE_MS = 60000;
 const HOUR_MS = 60 * MINUTE_MS;
